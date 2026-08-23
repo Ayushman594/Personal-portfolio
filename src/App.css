@@ -43,12 +43,14 @@ ul{
         display:flex;
         flex-direction:column;
         justify-content: center !important;
+        height:115vh;
     }
     .img-container{
         padding-left: 0 !important;
     }
-    .intro{
-        padding-left: 20px;
+    .intro img{
+        width: 55vw !important;
+        height: 25vh !important;
     }
    .homepage img{
         width:50vw;
@@ -58,7 +60,6 @@ ul{
         width:55vw;
         height:40vh;
     }
-       
     .aboutpage{
         height:fit-content;
     }
@@ -68,6 +69,9 @@ ul{
     .aboutpage p{
         width:55vw;
         margin-right:20px !important;
+    }
+    .intro{
+        padding-left:50px;
     }
     .skill-container{
         display:flex;
@@ -85,6 +89,7 @@ ul{
         display:flex;
         flex-direction:column;
         align-items:center;
+        height:105vh;
     }
     .homepage img{
         width:50vw;

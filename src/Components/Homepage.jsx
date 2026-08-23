@@ -11,7 +11,7 @@ const Homepage = () => {
        <div className="intro">
          <h2 className="text-light">Hi, My Name is Ayushman Choudhary</h2>
          <p className="fs-5 text-light">I am an aspiring web developer</p>
-         <a href="../Ayushman_Choudhary_resume (2) updated.pdf" download><button className="btn btn-success">Download Resume</button></a>
+         <a href="../../public/Ayushman_Choudhary_resume (2) updated.pdf" download><button className="btn btn-success">Download Resume</button></a>
        </div>
       </section>
     </>
