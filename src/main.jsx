@@ -7,7 +7,7 @@ import Projects from './Components/Projectspage.jsx'
 import About from './Components/Aboutpage.jsx'
 import App from './App.jsx'
 import {createBrowserRouter, RouterProvider} from 'react-router-dom'
-
+import ViewResponses from './Components/ViewResponses.jsx'
 const router = createBrowserRouter([
   {
     path: "/",
@@ -28,6 +28,9 @@ const router = createBrowserRouter([
   ,{
     path:"/contact",
     element:<Contact/>
+  },{
+    path:"/Response",
+    element:<ViewResponses/>
   }
 ]);
 

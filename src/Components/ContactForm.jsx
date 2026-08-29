@@ -1,13 +1,13 @@
 import {useForm} from 'react-hook-form'
+import services from '../Services/Service.js'
 
 function ContactForm() {
   const {register,handleSubmit,formState:{errors}}= useForm();
 
-  const onSubmit=(data)=>{
+  const onSubmit=async(data)=>{
         alert(`${data.name}, Thank you for filling the form. we will reach out to you soon`);
-        data.name="",
-        data.email="",
-        data.query=""
+        const response= await services.sendData("ContactData",data);
+        console.log(response);
   }
   return (
     <>

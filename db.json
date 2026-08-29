@@ -1,0 +1,23 @@
+{
+  "ContactData": [
+    {
+      "name": "Ayushman choudhary",
+      "email": "ayushmanchoudhary43@gmail.com",
+      "query": "Hi I am Ayushman Choudhary",
+      "id": "KekBa3Ij5PE"
+    },
+    {
+      "name": "Harsh Mehta",
+      "email": "hm1336@gmail.com",
+      "query": "Hi I am Harsh mehta . Wna",
+      "id": "TtfL4_gBbjQ"
+    },
+    {
+      "name": "Divya Khosla Kumar",
+      "email": "DkK@gmail.com",
+      "query": "What is this?",
+      "id": "gFNqQpAFtx0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
