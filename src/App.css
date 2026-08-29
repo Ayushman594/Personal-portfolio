@@ -52,6 +52,18 @@ ul{
         justify-content: center !important;
         height:115vh;
     }
+    .contact-details{
+        display:flex;
+        flex-direction: column;
+    }
+    .contactform{
+        width:100%;
+        padding-left:20px;
+        padding-right: 20px;
+    }
+    .other-details{
+        margin-top: 35px;
+    }
     .img-container{
         padding-left: 0 !important;
     }
@@ -98,6 +110,18 @@ ul{
         align-items:center;
         height:105vh;
     }
+     .contact-details{
+        display:flex;
+        flex-direction: column;
+    }
+    .contactform{
+        width:100%;
+        padding-left:40px;
+        padding-right: 40px;
+    }
+    .other-details{
+        margin-top: 35px;
+    }
     .homepage img{
         width:50vw;
         height:40vh;
@@ -143,6 +167,18 @@ ul{
         width:50vw;
         height:40vh;
     }
+    .contact-details{
+        display:flex;
+        flex-direction: column;
+    }
+    .contactform{
+        width:100%;
+        padding-left:40px;
+        padding-right: 40px;
+    }
+    .other-details{
+        margin-top: 35px;
+    }
     .homepage div{
         padding-left:0 !important;
     }
@@ -162,6 +198,18 @@ ul{
     .homepage img{
         width:30vw;
         height:30vh;
+    }
+    .contact-details{
+        display:flex;
+        flex-direction: column;
+    }
+    .contactform{
+        width:100%;
+        padding-left:50px;
+        padding-right: 50px;
+    }
+    .other-details{
+        margin-top: 35px;
     }
     .homepage img:hover{
         width:35vw;

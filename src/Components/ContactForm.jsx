@@ -2,9 +2,16 @@ import {useForm} from 'react-hook-form'
 
 function ContactForm() {
   const {register,handleSubmit,formState:{errors}}= useForm();
+
+  const onSubmit=(data)=>{
+        alert(`${data.name}, Thank you for filling the form. we will reach out to you soon`);
+        data.name="",
+        data.email="",
+        data.query=""
+  }
   return (
     <>
-       <form onSubmit={handleSubmit()}>
+       <form onSubmit={handleSubmit(onSubmit)}>
           <div className="d-flex flex-column mb-2">
              <label htmlFor="name" className='text-light'>Enter your Name</label>
              <input className='p-2 rounded' id="name" type="text" {...register("name", {required: "This field is mandatory",pattern: {

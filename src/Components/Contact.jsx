@@ -6,11 +6,11 @@ const Contact = () => {
       <Navbar/>
       <section className="contactpage bg-dark">
          <h3 className="text-info text-center pt-4">Contact us</h3>
-         <div className="d-flex justify-content-around mt-5">
+         <div className="d-flex  contact-details justify-content-around mt-5">
          <div className="contactform">
            <ContactForm/>
          </div>
-         <div>
+         <div className="other-details">
          <p className="text-center text-light mt-3"><strong>Mob no:</strong> +91 7758019102</p>
          <p className="text-center text-light"><strong>Email address:</strong> ayushmanchoudhary43@gmail.com</p>
          <div className="d-flex justify-content-center gap-5">
