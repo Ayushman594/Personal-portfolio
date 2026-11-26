@@ -9,6 +9,7 @@ function ContactForm() {
         const response= await services.sendData("ContactData",data);
         console.log(response);
   }
+  
   return (
     <>
        <form onSubmit={handleSubmit(onSubmit)}>
