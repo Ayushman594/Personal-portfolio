@@ -8,7 +8,7 @@
     width:30vw;
 }
 .contactform input:focus,.contactform textarea:focus{
-     box-shadow:3px 3px 4px 1px rgb(216, 245, 255);
+     box-shadow:3px 3px 1px 1px rgb(216, 245, 255);
      outline:none;
 }
 .aboutpage{

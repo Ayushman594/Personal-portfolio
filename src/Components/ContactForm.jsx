@@ -6,10 +6,10 @@ function ContactForm() {
 
   const onSubmit=async(data)=>{
         alert(`${data.name}, Thank you for filling the form. we will reach out to you soon`);
-        const response= await services.sendData("ContactData",data);
+        const response= await services.sendData("query",data);
         console.log(response);
   }
-  
+
   return (
     <>
        <form onSubmit={handleSubmit(onSubmit)}>

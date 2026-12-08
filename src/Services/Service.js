@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const api="http://localhost:5000";
+const api="http://localhost:8080";
 
 const services={
     sendData:async(endpoint,data)=>{
