@@ -5,8 +5,9 @@ function ContactForm() {
   const {register,handleSubmit,formState:{errors}}= useForm();
 
   const onSubmit=async(data)=>{
-        alert(`${data.name}, Thank you for filling the form. we will reach out to you soon`);
+        
         const response= await services.sendData("query",data);
+        alert(`${data.name}, Thank you for filling the form. we will reach out to you soon`);
         console.log(response);
   }
 
