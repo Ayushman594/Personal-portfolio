@@ -1,5 +1,7 @@
 import Nav from './Navbar.jsx'
 import photo from '../images/photo.JPG'
+import { TypeAnimation } from 'react-type-animation';
+
 const Homepage = () => {
   return (
     <>
@@ -10,7 +12,19 @@ const Homepage = () => {
        </div>
        <div className="intro">
          <h2 className="text-light">Hi, My Name is Ayushman Choudhary</h2>
-         <p className="fs-5 text-light">I am an aspiring web developer</p>
+         <TypeAnimation
+           sequence={[
+             "I am an aspiring web developer",
+             1000,
+             "",
+             500
+           ]}
+           wrapper="p"
+           cursor={true}
+           repeat={Infinity}
+           className="fs-5 text-light"
+           deletionSpeed={{ type: 'keyStrokeDelayInMs', value: 100 }}
+         />
          <a href="/files/Ayushman_Choudhary_Resume.pdf" download><button className="btn btn-success">Download Resume</button></a>
        </div>
       </section>
