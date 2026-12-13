@@ -2,21 +2,25 @@ import {useForm} from 'react-hook-form'
 import services from '../Services/Service.js'
 
 function ContactForm() {
-  const {register,handleSubmit,formState:{errors}}= useForm();
+  const {register,handleSubmit,reset,formState:{errors}}= useForm();
 
   const onSubmit=async(data)=>{
-        
-        const response= await services.sendData("query",data);
-        alert(`${data.name}, Thank you for filling the form. we will reach out to you soon`);
-        console.log(response);
+        try {
+          await services.sendData("query",data);
+          reset();
+          alert(`${data.name}, Thank you for filling the form. we will reach out to you soon`);
+        } catch (error) {
+          console.error("Failed to submit contact form:", error);
+          alert("Unable to submit your message. Please try again.");
+        }
   }
 
   return (
     <>
        <form onSubmit={handleSubmit(onSubmit)}>
-          <div className="d-flex flex-column mb-2">
+          <div className="d-flex flex-column mb-4">
              <label htmlFor="name" className='text-light'>Enter your Name</label>
-             <input className='p-2 rounded' id="name" type="text" {...register("name", {required: "This field is mandatory",pattern: {
+             <input className='p-2 rounded'  id="name" type="text" {...register("name", {required: "This field is mandatory",pattern: {
                   value: /^[A-Za-z]+(?:\s[A-Za-z]+)*$/,
                   message: "Name should contain only letters and spaces",
                 }})} />
@@ -26,9 +30,9 @@ function ContactForm() {
               ""
             )}
           </div>
-          <div className="d-flex flex-column mb-2">
+          <div className="d-flex flex-column mb-4">
              <label htmlFor="email"  className='text-light'>Enter your Email</label>
-             <input className='p-2 rounded' type="text" id="email" {...register("email", {required: "This field is mandatory",pattern: {
+             <input className='p-2 rounded'  id="email" type="text" {...register("email", {required: "This field is mandatory",pattern: {
       value: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
       message: "Enter a valid email address",
              }})} />
@@ -38,7 +42,7 @@ function ContactForm() {
               ""
             )}
           </div>
-          <div className="d-flex flex-column mb-2">
+          <div className="d-flex flex-column mb-4">
              <label htmlFor="query"  className='text-light'>Enter your Query:</label>
              <textarea className=' p-1 rounded' id="query" {...register("query", {required: "This field is mandatory"})} />
              {errors.query ? (
