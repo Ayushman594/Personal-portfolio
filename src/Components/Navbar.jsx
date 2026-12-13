@@ -9,7 +9,7 @@ const Navbar = () => {
       <span className="navbar-toggler-icon bg-light"></span>
     </button>
     <div className="collapse navbar-collapse" id="navbarNav">
-      <ul className="navbar-nav">
+      <ul className="navbar-nav gap-4">
         <li className="nav-item">
           <Link className="nav-link active text-light" aria-current="page" to="/">Home</Link>
         </li>
