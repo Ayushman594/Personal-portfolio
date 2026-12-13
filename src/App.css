@@ -32,8 +32,8 @@ ul{
     flex-wrap:wrap;
 }
 .homepage img{
-    width:20vw;
-    height:40vh;
+    width:18vw;
+    height:35vh;
     transition: 1s ease-in-out;
 }
 .text-justify{
@@ -41,8 +41,7 @@ ul{
     text-justify: inter-word;
 }
 .homepage img:hover{
-    width:25vw;
-    height:45vh;
+    transform:scale(1.1);
 }
 @media (max-width:499px){
     .homepage{
