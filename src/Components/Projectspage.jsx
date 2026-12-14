@@ -1,20 +1,29 @@
 import Navbar from "./Navbar"
+import ShopEaseimg from "../images/ShopEase project.png"
+import Learnhubimg from "../images/Learnhub.png"
+import SmartVoyageimg from "../images/smartvoyage homepage.png"
+import JobConnectimg from "../images/jobconnect.png"
 const Projectspage = () => {
     let projectsdata=[{
-        name:"To-Do List",
-        description:"A simple to-do list application built with HTML,CSS and JavaScript. It allows users to add, edit, and delete tasks, helping them stay organized and manage their daily activities efficiently.",
-        technologies:["JavaScript","HTML","CSS"],
-        link:"https://ayushman594.github.io/To-Do-list-/"
+        name:"ShopEase",
+        description:"A simple e-commerce application built with HTML,CSS and JavaScript. It allows users to browse products, add them to the cart, and proceed to checkout.",
+        technologies:["JavaScript","HTML","CSS","React","Bootstrap","Springboot","MySQL"],
+        link:ShopEaseimg
     },{
-        name:"Basic Calculator",
-        description:"A basic calculator application developed using HTML,CSS and JavaScript. It provides functionalities for addition, subtraction, multiplication, and division, allowing users to perform simple calculations with an intuitive interface.",
-        technologies:["JavaScript","HTML","CSS"],
-        link:"https://ayushman594.github.io/Basic-calculator-/"
+        name:"LearnHub",
+        description:"A learning management application developed using HTML,CSS and JavaScript. It provides a platform for students to access courses, submit assignments, and track their progress.",
+        technologies:["JavaScript","HTML","CSS","React","Bootstrap"],
+        link:Learnhubimg
     },{
-        name:"Tic Tac Toe App",
-        description:"A two player Tic Tac Toe game created by using HTML, CSS and JavaScript where one select between X and O and other person get assigned a value opposite to first player selection and they can start playing",
-        technologies:["HTML","JavaScript","CSS"],
-        link:"https://ayushman594.github.io/Tic-Tac-Toe-Game/"
+        name:"Smart Voyage- Travel Booking Website",
+        description:"A travel booking website developed using HTML, CSS and JavaScript. It allows users to search for flights, hotels, and rental cars, and make reservations.",
+        technologies:["HTML","JavaScript","CSS","React","Bootstrap"],
+        link:SmartVoyageimg
+    },{
+        name:"JobConnect- Job Portal",
+        description:"A job portal application built with HTML, CSS and JavaScript,React js. It enables job seekers to search for job listings, submit applications",
+        technologies:["HTML","JavaScript","CSS","React","Bootstrap"],
+        link:JobConnectimg
     }]
   return (
     <>
@@ -26,8 +35,16 @@ const Projectspage = () => {
                 <div key={index} className="m-auto p-5">
                     <h4 className="text-warning">{index + 1}. {project.name}</h4>
                     <p className="text-justify mt-3">{project.description}</p>
-                    <p className="mt-3">Technologies Used: {project.technologies.join(", ")}</p>
-                    <a href={project.link} className="btn btn-primary" target="_blank">View Project</a>
+                    <p className="mt-3">Technologies Used: 
+                        <ul className="d-flex gap-3 mt-2 flex-column flex-wrap">
+                            {project.technologies.map((tech,techIndex)=>{
+                                return (
+                                    <li key={techIndex}>{tech}</li>
+                                )
+                            })}
+                        </ul>
+                    </p>
+                    <img src={project.link} alt={project.name} className="img-fluid mt-3" />
                 </div>
             )
         })}
