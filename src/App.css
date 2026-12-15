@@ -70,12 +70,11 @@ ul{
         height: 25vh !important;
     }
    .homepage img{
-        width:50vw;
-        height:35vh;
+        width:60vw;
+        height:40vh;
     }
     .homepage img:hover{
-        width:55vw;
-        height:40vh;
+        transform:scale(1.1);
     }
     .aboutpage{
         height:fit-content;
@@ -125,8 +124,7 @@ ul{
         height:40vh;
     }
     .homepage img:hover{
-        width:55vw;
-        height:45vh;
+        transform:scale(1.1);
     }
     .homepage div{
         padding-left:0 !important;
@@ -162,8 +160,7 @@ ul{
         height:35vh;
     }
     .homepage img:hover{
-        width:50vw;
-        height:40vh;
+        transform:scale(1.1);
     }
     .contact-details{
         display:flex;
@@ -210,8 +207,7 @@ ul{
         margin-top: 35px;
     }
     .homepage img:hover{
-        width:35vw;
-        height:35vh;
+       transform:scale(1.1);
     }
     .homepage div{
         padding-left:0 !important;
@@ -234,8 +230,7 @@ ul{
         height:35vh;
     }
     .homepage img:hover{
-        width:35vw;
-        height:40vh;
+       transform:scale(1.1);
     }
     .homepage div{
         padding-left:0 !important;
