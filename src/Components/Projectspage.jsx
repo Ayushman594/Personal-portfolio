@@ -2,7 +2,8 @@ import Navbar from "./Navbar"
 import ShopEaseimg from "../images/ShopEase project.png"
 import Learnhubimg from "../images/Learnhub.png"
 import SmartVoyageimg from "../images/smartvoyage homepage.png"
-import JobConnectimg from "../images/jobconnect.png"
+import JobConnectimg from "../images/JobConnect.png"
+
 const Projectspage = () => {
     let projectsdata=[{
         name:"ShopEase",
