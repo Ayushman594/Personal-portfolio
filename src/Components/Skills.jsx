@@ -5,7 +5,7 @@ const Skills = () => {
     skills:["HTML","CSS","Bootstrap","JavaScript","React"]
   },{
     type:"Backend",
-    skills:["Node JS","Express JS","Python"]
+    skills:["Node JS","Express JS","Java","Springboot"]
   },{
     type:"Database",
     skills:["MySQL","Mongodb"]
