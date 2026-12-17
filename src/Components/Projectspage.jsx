@@ -3,8 +3,12 @@ import ShopEaseimg from "../images/ShopEase project.png"
 import Learnhubimg from "../images/Learnhub.png"
 import SmartVoyageimg from "../images/smartvoyage homepage.png"
 import JobConnectimg from "../images/JobConnect.png"
-
+import { useState } from 'react';
+import context from '../Context/Context.jsx'
 const Projectspage = () => {
+
+    const [isDarkMode, setIsDarkMode]=useState(true)
+    
     let projectsdata=[{
         name:"ShopEase",
         description:"A simple e-commerce application built with HTML,CSS and JavaScript. It allows users to browse products, add them to the cart, and proceed to checkout.",
@@ -28,15 +32,17 @@ const Projectspage = () => {
     }]
   return (
     <>
+     <context.Provider value={{isDarkMode, setIsDarkMode}}>
       <Navbar />
-      <section className="projectspage bg-dark text-light">
-        <h3 className="text-center text-info pt-5">Projects</h3>
+      </context.Provider>
+      <section className={"projectspage"+ (isDarkMode ? " bg-dark text-light" : " bg-light text-dark")}>
+        <h3 className={ isDarkMode ? "text-center text-info fs-3 pt-3" : "text-center text-primary fs-3 pt-3"}>Projects</h3>
         {projectsdata.map((project,index)=>{
             return (
                 <div key={index} className="m-auto p-5">
-                    <h4 className="text-warning">{index + 1}. {project.name}</h4>
+                    <h4 className={ isDarkMode ? "text-warning" : "text-primary"}>{index + 1}. {project.name}</h4>
                     <p className="text-justify mt-3">{project.description}</p>
-                    <p className="mt-3">Technologies Used: 
+                    Technologies Used: 
                         <ul className="d-flex gap-3 mt-2 flex-column flex-wrap">
                             {project.technologies.map((tech,techIndex)=>{
                                 return (
@@ -44,7 +50,6 @@ const Projectspage = () => {
                                 )
                             })}
                         </ul>
-                    </p>
                     <img src={project.link} alt={project.name} className="img-fluid mt-3" />
                 </div>
             )

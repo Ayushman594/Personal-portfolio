@@ -1,8 +1,11 @@
 import {useForm} from 'react-hook-form'
 import services from '../Services/Service.js'
-
+import { useContext } from 'react';
+import context from '../Context/Context.jsx'
 function ContactForm() {
   const {register,handleSubmit,reset,formState:{errors}}= useForm();
+  
+  const theme=useContext(context);
 
   const onSubmit=async(data)=>{
         try {
@@ -19,7 +22,7 @@ function ContactForm() {
     <>
        <form onSubmit={handleSubmit(onSubmit)}>
           <div className="d-flex flex-column mb-4">
-             <label htmlFor="name" className='text-light'>Enter your Name</label>
+             <label htmlFor="name" className={theme.isDarkMode ? "text-light" : "text-dark"}>Enter your Name</label>
              <input className='p-2 rounded'  id="name" type="text" {...register("name", {required: "This field is mandatory",pattern: {
                   value: /^[A-Za-z]+(?:\s[A-Za-z]+)*$/,
                   message: "Name should contain only letters and spaces",
@@ -31,7 +34,7 @@ function ContactForm() {
             )}
           </div>
           <div className="d-flex flex-column mb-4">
-             <label htmlFor="email"  className='text-light'>Enter your Email</label>
+             <label htmlFor="email"  className={theme.isDarkMode ? "text-light" : "text-dark"}>Enter your Email</label>
              <input className='p-2 rounded'  id="email" type="text" {...register("email", {required: "This field is mandatory",pattern: {
       value: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
       message: "Enter a valid email address",
@@ -43,7 +46,7 @@ function ContactForm() {
             )}
           </div>
           <div className="d-flex flex-column mb-4">
-             <label htmlFor="query"  className='text-light'>Enter your Query:</label>
+             <label htmlFor="query"  className={theme.isDarkMode ? "text-light" : "text-dark"}>Enter your Query:</label>
              <textarea className=' p-1 rounded' id="query" {...register("query", {required: "This field is mandatory"})} />
              {errors.query ? (
               <p className="text-danger">{errors.query.message}</p>
